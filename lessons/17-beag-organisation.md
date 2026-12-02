@@ -1,7 +1,7 @@
 # Lesson 5.3 — BEAG Computer Organisation in Detail
 
 > Based on lecture slides **5.3 BEAG computer organisation in detail** (COMP20020) and the circuits `beag_harward.circ` / `beag_von_neumann.circ`.
-> ⬅️ [5.2 Programming the BEAG](16-beag-programming.md) · [Index](../README.md)
+> ⬅️ [5.2 Programming the BEAG](16-beag-programming.md) · [Index](../README.md) · ➡️ [5.4 Memory-Mapped Devices & Buses](18-memory-mapped-devices-buses.md)
 
 ## What are we learning?
 

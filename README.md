@@ -25,6 +25,8 @@ Simple, beginner-friendly lesson notes for **COMP20020 Digital Systems** (UCD), 
 | 15 | [5.1 Computer Organisation](lessons/15-computer-organisation-intro.md) | stored-program control, ISA vs organisation, Harvard vs von Neumann, fetch–decode–execute, the BEAG instruction set & encoding | 9 Qs |
 | 16 | [5.2 Programming the BEAG](lessons/16-beag-programming.md) | lli/lhi, arithmetic, lw/sw, memory map & I/O, branches, loops, if-then-else, the backwards printer | 10 Qs |
 | 17 | [5.3 BEAG Organisation in Detail](lessons/17-beag-organisation.md) | PC, program memory, decoder & control signals, register file, ALU, sign extension, data memory, von Neumann fetch/execute | 9 Qs |
+| 18 | [5.4 Memory-Mapped Devices & Buses](lessons/18-memory-mapped-devices-buses.md) | address space, memory map, address decoding, memory-mapped I/O, tri-state gates, buses & adapters, PC/phone/SoC hardware | 11 Qs |
+| 19 | [5.5 Serial Communications](lessons/19-serial-communications.md) | serial vs parallel, PISO/SIPO shift registers, standards, SPI, RS-232 framing & baud rate, LVDS | 12 Qs |
 
 > Lectures 2.2 and 2.5 weren't in the uploaded slide set. The Sum-of-Products basics that 2.3 relies on are covered briefly in Lesson 4.
 
@@ -72,3 +74,7 @@ The [`circuits/`](circuits/) folder holds Logisim-evolution (v3.8/3.9) files tha
 | BEAG memory map | ROM 0x0000 · RAM 0x2000 · display 0x4000 · key ready 0x4001 · key code 0x4002 |
 | Branch | taken: PC = PC + offset (from the branch itself); `bz r0,0` = stop |
 | Sign extension | copy bit 7 into bits 15–8 |
+| Address decoding | top bits → which part (comparator), bottom bits → location inside |
+| Tri-state | ENABLE = 0 → High-Z; only one enabled per shared wire |
+| SPI wires | SCLK, MOSI (from master), MISO (from slave), SS (per slave) |
+| RS-232 frame | idle 1 · start 0 · 8 data bits LSB first · stop 1; bytes/s ≈ baud ÷ 10 |
